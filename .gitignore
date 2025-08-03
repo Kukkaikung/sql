@@ -1,0 +1,24 @@
+# Ignore virtual environment
+sql_venv/
+ENV/
+env/
+.venv/
+.VENV/
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore macOS and Linux system files
+.DS_Store
+Thumbs.db
+
+# Ignore environment variables
+.env
